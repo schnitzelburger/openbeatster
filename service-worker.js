@@ -3,10 +3,10 @@ const CACHE_NAME = "openbeatster-cache-v1";
 const assetsToCache = [
   "/",
   "/index.html",
-  "/style.css",
-  "/main.js",
   "/config.js",
-  "/manifest.json",
+  "/public/main.js",
+  "/public/manifest.json",
+  "/public/style.css",
   "https://sdk.scdn.co/spotify-player.js"
 ];
 
